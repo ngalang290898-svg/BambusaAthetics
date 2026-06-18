@@ -1,0 +1,6 @@
+{
+  "name": "Bambusa Athletics 2026",
+  "description": "Portal Rasmi Temasya Sukan Olahraga MSS SK Kebangsaan Bebuloh 2026, dikuasai oleh Bambusa Sports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
